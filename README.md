@@ -7,7 +7,7 @@ This repository contains complete Manual QA Testing documentation for the Contro
 The testing focused on validating authentication workflows, OTP verification, dashboard functionality, navigation, accessibility, usability, and overall application quality.
 
 ---
-
+![image](https://github.com/Itsyashasvibhati/Controlled-Hub-Mobile-Application-Testing/blob/98fa14451681be853cccfe9c751f02ab1f9151f8/Controlled1.png)
 ## Project Details
 
 | Field            | Details                                   |
